@@ -203,12 +203,10 @@ console.log(jaminarx);
 
 let konfet = 23;
 let bola = 5;
-let ulushi = Math.floor(konfet / bola);
+let ulushi = (konfet / bola);
 let qoldigi = konfet % bola;
 console.log(ulushi);
 console.log(qoldigi);
-
-
 
 
 
