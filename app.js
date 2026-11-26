@@ -105,7 +105,7 @@ console.log(chiroqYoniq);
 // 10. Yashirin son ( "5" + 3 ): Konsolga "5" + 3 va 5 + 3 natijalarini chiqaring. Nima uchun biri
 // "53" bo‘ladi-yu, ikkinchisi 8 chiqadi?
 
-Yashirinson = ("53" + 3);
+Yashirinson = ("5" + 3);
 Yashirinson2 = (5 + 3);
 console.log(Yashirinson);
 console.log(Yashirinson2);
@@ -203,7 +203,7 @@ console.log(jaminarx);
 
 let konfet = 23;
 let bola = 5;
-let ulushi = (konfet / bola)-qoldiq;
+let ulushi = (konfet / bola)-qoldigi;
 let qoldigi = konfet % bola;
 console.log(ulushi);
 console.log(qoldigi);
